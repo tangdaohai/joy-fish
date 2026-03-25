@@ -1,0 +1,82 @@
+{
+  "game.title": "Happy Fishing",
+  "game.start": "Start Game",
+  "game.pause": "Pause",
+  "game.resume": "Resume",
+  "game.settings": "Settings",
+  "game.shop": "Shop",
+  "game.achievements": "Achievements",
+  "game.leaderboard": "Leaderboard",
+  
+  "ui.confirm": "Confirm",
+  "ui.cancel": "Cancel",
+  "ui.close": "Close",
+  "ui.back": "Back",
+  "ui.next": "Next",
+  "ui.previous": "Previous",
+  "ui.submit": "Submit",
+  
+  "player.gold": "Gold",
+  "player.level": "Level",
+  "player.exp": "EXP",
+  "player.score": "Score",
+  "player.record": "Best Record",
+  
+  "cannon.upgrade": "Upgrade Cannon",
+  "cannon.level": "Cannon Level",
+  "cannon.cost": "Upgrade Cost",
+  "cannon.power": "Power",
+  
+  "bullet.multiplier": "Multiplier",
+  "bullet.cost": "Gold Cost",
+  
+  "fish.common": "Common Fish",
+  "fish.rare": "Rare Fish",
+  "fish.boss": "BOSS Fish",
+  "fish.caught": "Caught",
+  "fish.escaped": "Escaped",
+  
+  "reward.gold": "Gold Reward",
+  "reward.diamond": "Diamond Reward",
+  "reward.item": "Item Reward",
+  "reward.daily": "Daily Reward",
+  "reward.video": "Watch Video for Reward",
+  
+  "ad.reward.title": "Watch Video for Double Rewards",
+  "ad.reward.desc": "Watch a short video to get double gold rewards!",
+  "ad.watch": "Watch Ad",
+  "ad.skip": "Skip Ad",
+  "ad.closed": "Ad Closed",
+  
+  "settings.music": "Music",
+  "settings.sfx": "Sound Effects",
+  "settings.language": "Language",
+  "settings.quality": "Graphics Quality",
+  "settings.vibration": "Vibration",
+  "settings.on": "ON",
+  "settings.off": "OFF",
+  
+  "shop.buy": "Buy",
+  "shop.owned": "Owned",
+  "shop.insufficient_gold": "Insufficient Gold",
+  "shop.purchase_success": "Purchase Successful",
+  
+  "achievement.completed": "Completed",
+  "achievement.in_progress": "In Progress",
+  "achievement.claim": "Claim Reward",
+  "achievement.claimed": "Claimed",
+  
+  "message.welcome": "Welcome to Happy Fishing!",
+  "message.level_up": "Congratulations! Level Up!",
+  "message.new_record": "New Record!",
+  "message.bankruptcy": "Received bankruptcy补助 {amount} gold",
+  "message.daily_reward": "Daily reward {amount} gold collected",
+  
+  "error.network": "Network Connection Failed",
+  "error.purchase_failed": "Purchase Failed",
+  "error.ad_failed": "Ad Load Failed",
+  "error.system_error": "System Error",
+  
+  "platform.wechat.share_title": "Happy Fishing - Let's Play Together!",
+  "platform.wechat.share_desc": "Super fun fishing game, massive gold waiting for you!"
+}

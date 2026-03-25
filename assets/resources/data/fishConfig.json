@@ -1,0 +1,61 @@
+{
+  "fishTypes": [
+    {
+      "id": 1,
+      "name": "小丑鱼",
+      "nameEn": "Clownfish",
+      "type": 1,
+      "speed": 150,
+      "reward": 10,
+      "catchRate": 0.6,
+      "health": 1,
+      "scale": 0.8,
+      "color": "#FF6B6B",
+      "description": "常见的小丑鱼，容易捕获"
+    },
+    {
+      "id": 2,
+      "name": "热带鱼",
+      "nameEn": "TropicalFish",
+      "type": 2,
+      "speed": 100,
+      "reward": 25,
+      "catchRate": 0.4,
+      "health": 3,
+      "scale": 1.0,
+      "color": "#4ECDC4",
+      "description": "色彩斑斓的热带鱼"
+    },
+    {
+      "id": 3,
+      "name": "鲨鱼",
+      "nameEn": "Shark",
+      "type": 3,
+      "speed": 60,
+      "reward": 100,
+      "catchRate": 0.25,
+      "health": 10,
+      "scale": 1.5,
+      "color": "#95E1D3",
+      "description": "大型鲨鱼，需要多次攻击"
+    },
+    {
+      "id": 4,
+      "name": "鲸鱼",
+      "nameEn": "Whale",
+      "type": 4,
+      "speed": 40,
+      "reward": 500,
+      "catchRate": 0.15,
+      "health": 30,
+      "scale": 2.5,
+      "color": "#F7D794",
+      "description": "稀有的鲸鱼 BOSS，超高奖励"
+    }
+  ],
+  "spawnSettings": {
+    "baseInterval": 2.0,
+    "minInterval": 0.5,
+    "maxFishOnScreen": 10
+  }
+}

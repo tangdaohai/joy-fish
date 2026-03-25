@@ -1,0 +1,82 @@
+{
+  "game.title": "欢乐捕鱼",
+  "game.start": "开始游戏",
+  "game.pause": "暂停",
+  "game.resume": "继续游戏",
+  "game.settings": "设置",
+  "game.shop": "商店",
+  "game.achievements": "成就",
+  "game.leaderboard": "排行榜",
+  
+  "ui.confirm": "确认",
+  "ui.cancel": "取消",
+  "ui.close": "关闭",
+  "ui.back": "返回",
+  "ui.next": "下一个",
+  "ui.previous": "上一个",
+  "ui.submit": "提交",
+  
+  "player.gold": "金币",
+  "player.level": "等级",
+  "player.exp": "经验值",
+  "player.score": "得分",
+  "player.record": "最佳记录",
+  
+  "cannon.upgrade": "升级炮台",
+  "cannon.level": "炮台等级",
+  "cannon.cost": "升级消耗",
+  "cannon.power": "威力",
+  
+  "bullet.multiplier": "倍率",
+  "bullet.cost": "消耗金币",
+  
+  "fish.common": "普通鱼",
+  "fish.rare": "稀有鱼",
+  "fish.boss": "BOSS 鱼",
+  "fish.caught": "捕获",
+  "fish.escaped": "逃跑",
+  
+  "reward.gold": "金币奖励",
+  "reward.diamond": "钻石奖励",
+  "reward.item": "道具奖励",
+  "reward.daily": "每日奖励",
+  "reward.video": "观看视频获得奖励",
+  
+  "ad.reward.title": "观看视频获得双倍奖励",
+  "ad.reward.desc": "观看一段短视频，即可获得双倍金币奖励！",
+  "ad.watch": "观看广告",
+  "ad.skip": "跳过广告",
+  "ad.closed": "广告已关闭",
+  
+  "settings.music": "背景音乐",
+  "settings.sfx": "音效",
+  "settings.language": "语言",
+  "settings.quality": "画质质量",
+  "settings.vibration": "震动反馈",
+  "settings.on": "开",
+  "settings.off": "关",
+  
+  "shop.buy": "购买",
+  "shop.owned": "已拥有",
+  "shop.insufficient_gold": "金币不足",
+  "shop.purchase_success": "购买成功",
+  
+  "achievement.completed": "已完成",
+  "achievement.in_progress": "进行中",
+  "achievement.claim": "领取奖励",
+  "achievement.claimed": "已领取",
+  
+  "message.welcome": "欢迎来到欢乐捕鱼！",
+  "message.level_up": "恭喜升级！",
+  "message.new_record": "创造新纪录！",
+  "message.bankruptcy": "获得破产补助 {amount} 金币",
+  "message.daily_reward": "领取每日奖励 {amount} 金币",
+  
+  "error.network": "网络连接失败",
+  "error.purchase_failed": "购买失败",
+  "error.ad_failed": "广告加载失败",
+  "error.system_error": "系统错误",
+  
+  "platform.wechat.share_title": "欢乐捕鱼，一起来玩吧！",
+  "platform.wechat.share_desc": "超好玩的单机捕鱼游戏，海量金币等你来拿！"
+}
